@@ -1,0 +1,47 @@
+
+body {
+background-color:lightgray;
+
+}
+
+.header {
+    background-color: white;
+    text-align: center;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+.feed-instagram {
+    margin: auto;
+    width: 400px;
+}
+
+#DVig h2, p {
+padding-left: 5px;
+}
+
+#DVig p {
+    padding-bottom: 5px;
+}
+
+.body-instagram {
+    margin-top: 30px;
+    background-color: white;
+    width: 400px;
+}
+
+.post-header {
+    display: flex;
+}
+
+.post-header p {
+    width: 210px;
+    color: gray;
+    text-align: right;
+    font-size: small;
+}
+
+img {
+    width: 100%;
+    height: 350px;
+}
